@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio</title>
+    <meta name="theme-color" content="#0b1024">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Poppins', 'ui-sans-serif', 'system-ui', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="min-h-screen bg-[#0b1024] font-sans text-slate-100 antialiased selection:bg-fuchsia-500/40">
+
+<header class="relative overflow-hidden bg-gradient-to-br from-[#111936] via-[#2a2468] to-[#6d28d9] px-4 py-12 text-center">
+  <div class="pointer-events-none absolute -left-20 -top-20 h-64 w-64 rounded-full bg-fuchsia-500/20 blur-3xl"></div>
+  <div class="pointer-events-none absolute -bottom-24 -right-16 h-64 w-64 rounded-full bg-violet-400/20 blur-3xl"></div>
+  <h1 class="relative text-3xl font-extrabold tracking-tight text-white drop-shadow sm:text-5xl">Fotos - KAUÊ</h1>
+</header>
+
+<nav class="sticky top-0 z-10 border-b border-white/10 bg-[#0b1024]/80 backdrop-blur">
+  <p class="mx-auto flex max-w-6xl flex-wrap items-center justify-center gap-2 px-4 py-3 sm:gap-4">
+    <a href="index.html" class="rounded-full px-5 py-2 text-sm font-semibold transition bg-white/5 text-slate-200 hover:bg-violet-500/30 hover:text-white">Início</a>
+    <a href="sobremim.html" class="rounded-full px-5 py-2 text-sm font-semibold transition bg-white/5 text-slate-200 hover:bg-violet-500/30 hover:text-white">Sobre mim</a>
+    <a href="contatos.html" class="rounded-full px-5 py-2 text-sm font-semibold transition bg-white/5 text-slate-200 hover:bg-violet-500/30 hover:text-white">Contato</a>
+    <a href="Fotos.html" class="rounded-full px-5 py-2 text-sm font-semibold transition bg-violet-500 text-white shadow-lg shadow-violet-500/30">Fotos</a>
+  </p>
+</nav>
+
+<main class="mx-auto max-w-5xl px-5 py-12">
+  <div class="grid grid-cols-1 gap-6 md:grid-cols-2">
+    <div class="group overflow-hidden rounded-3xl border border-white/10 bg-white/[0.04] shadow-2xl shadow-black/30"><img class="h-[420px] w-full object-cover transition duration-500 group-hover:scale-105" src="ffotos/f1.jpeg" alt="Foto 1"></div>
+    <div class="group overflow-hidden rounded-3xl border border-white/10 bg-white/[0.04] shadow-2xl shadow-black/30"><img class="h-[420px] w-full object-cover transition duration-500 group-hover:scale-105" src="ffotos/f2.jpeg" alt="Foto 2"></div>
+    <div class="group overflow-hidden rounded-3xl border border-white/10 bg-white/[0.04] shadow-2xl shadow-black/30"><img class="h-[420px] w-full object-cover transition duration-500 group-hover:scale-105" src="ffotos/f3.jpeg" alt="Foto 3"></div>
+    <div class="group overflow-hidden rounded-3xl border border-white/10 bg-white/[0.04] shadow-2xl shadow-black/30"><img class="h-[420px] w-full object-cover transition duration-500 group-hover:scale-105" src="ffotos/f4.jpeg" alt="Foto 4"></div>
+  </div>
+</main>
+
+<footer class="mt-24 border-t border-white/10 bg-[#080d1d] px-4 py-8 text-center">
+  <h2 class="mx-auto max-w-3xl text-xs font-medium leading-relaxed text-slate-400 sm:text-sm">© 2026 Fancisco Kauê de Lima Gonçalves – Portfólio desenvolvido na disciplina de HTML/CSS.</h2>
+</footer>
+
+</body>
+</html>
